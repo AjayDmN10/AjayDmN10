@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Ajay Subash
 
-🎓 **B.Tech student in Artificial Intelligence & Data Science** · Open to internships
+🎓 **B.Tech student in Artificial Intelligence & Data Science** · Open to Work!
 
 ## 🌐 Socials
 
@@ -8,18 +8,18 @@
 
 ## 💫 About me
 
-I build iPhone apps, browser extensions and AI tools. I’m exploring full-stack development and database administration, with a particular interest in automation, testing and debugging.
+An Artificial Intelligence and Data Science undergraduate passionate about software engineering, AI, cloud computing, and cybersecurity. I enjoy building practical solutions across web, mobile, and intelligent systems while exploring full-stack development, automation, and emerging technologies.
 
-**Always curious. Constantly learning. Passionately building.**
+**Driven by curious. Constantly learning. Passionately building.**
 
 ## 📌 Featured projects
 
 | Project | What it does | Tech stack |
 | :--- | :--- | :--- |
-| 📱 **PersonalToDo** <br> 🔒 Private | Organizes tasks, reminders, notes and expenses on iPhone. | Swift, Core Data |
+| 📱 [**PersonalToDo**](https://github.com/AjayDmN10/PersonalToDo) | Organizes tasks, reminders, notes and expenses on iPhone. | Swift, Core Data |
 | 🛒 [**Centralized Wishlist**](https://github.com/AjayDmN10/Centralized-Wishlist) | Saves Amazon and Flipkart products to one wishlist from Chrome. | JavaScript, Node.js, SQLite |
 | 🤖 [**ReproBot**](https://github.com/AjayDmN10/Repro-Bot) | Flags duplicate GitHub issues and tries to reproduce bugs in a demo app. | Python, LangGraph, Streamlit |
-| 👕 **Virtual Fitting** <br> 🔒 Private | Tracks body movement to overlay outfits on a live camera feed. | Python, OpenCV, MediaPipe |
+| 👕 [**Virtual Fitting**](https://github.com/AjayDmN10/Virtual-Fitting) | Tracks body movement to overlay outfits on a live camera feed. | Python, OpenCV, MediaPipe |
 
 ## 💻 Tech stack
 
@@ -32,7 +32,7 @@ I build iPhone apps, browser extensions and AI tools. I’m exploring full-stack
 
 ![GitHub contribution streak](https://streak-stats.demolab.com/?user=AjayDmN10&theme=dark&hide_border=true)
 
-### ✍️ Random dev quote
+### ✍️ Dev quote
 
 ![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
